@@ -14,8 +14,9 @@
 <br>
 ## Team Diversity
 This active assiment solution was designed, developed and produced by a multicultural team of various religious and politican beliefs, genders identities, education and work expirence.
-We are 3 man 2 woman , we range in age from 23 to 28 , using diffent operting systems and very different hardware :)
-Some of us are happiely married some of us are single and some in between , One of our team members is also Hearing impaired.
+We are 2 women and 3 men, our age is from 23 to 28.
+Some of us are happiely married some of us single and some in between. One of our team members is also Hearing impaired.
+In addition to the gender differences and interpersonal , we are using a different operating systems and diverse hardware.
 
 ## Client
 our product was designed for madeJLM a community-based non for profit organization which aims is "connecting, growing and empowering Jerusalem's startup and tech community."
@@ -26,5 +27,5 @@ Project maintainers have the right and responsibility to remove, edit, or reject
 Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by opening an issue or contacting one or more of the project maintainers or via our company e-mail listed below.
 
 ## Team Communication
-Our team will conducts meetings and day-to-day interactions using out gitter-chat (link in main page) , whatsapp grop , and emails. 
+Our team will conducts meetings and day-to-day interactions using out gitter-chat (link in main page) , whatsapp group , and emails. 
 If you want to conntect us you can do that at activec.madejlm@gmail.com 
