@@ -15,7 +15,7 @@
 ## Team Diversity
 This active assiment solution was designed, developed and produced by a multicultural team of various religious and politican beliefs, genders identities, education and work expirence.
 We are 3 man 2 woman , we range in age from 23 to 28 , using diffent operting systems and very different hardware :)
-Some of us are happiely merried some of us are single and some in between , One of our team members is also Hearing impaired.
+Some of us are happiely married some of us are single and some in between , One of our team members is also Hearing impaired.
 
 ## Client
 our product was designed for madeJLM a community-based non for profit organization which aims is "connecting, growing and empowering Jerusalem's startup and tech community."
