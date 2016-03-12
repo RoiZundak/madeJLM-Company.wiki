@@ -2,15 +2,15 @@
 
 ## Team Members
 <a href="https://github.com/RoiZundak">
-<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/roi.jpg" alt="Roi Cohen" width="100" height="100">
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/Images/roi.jpg" alt="Roi Cohen" width="100" height="100">
 <a href="https://github.com/DavidOhayonSe">
-<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/david.jpg" alt="David Ohayon" width="100" height="100">
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/Images/david.jpg" alt="David Ohayon" width="100" height="100">
 <a href="https://github.com/moriatu">
-<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/moria.jpg" alt="Moria Tuchband" width="100" height="100">
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/Images/moria.jpg" alt="Moria Tuchband" width="100" height="100">
 <a href="https://github.com/yuval66">
-<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/yuval.jpg" alt="Yuval Tzidkihu" width="100" height="100">
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/Images/yuval.jpg" alt="Yuval Tzidkihu" width="100" height="100">
 <a href="https://github.com/noyBarak">
-<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/noy.jpg" alt="Noy Barak" width="100" height="100">
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/Images/noy.jpg" alt="Noy Barak" width="100" height="100">
 <br>
 
 ## Team Diversity
