@@ -1,15 +1,18 @@
 # Project Inception / Planning Page
 
 ### Process
-We use a hybrid of waterfall and Scrum processes, but this is only because the course team forced us. In reallife we are [hackers](https://vimeo.com/110554082) who don't need all of that :-)
+We will use a hybrid of waterfall and an Agile software development Proccess.
 
 ### Initial Feature List
 
-0.
+:one: Allow HR / Manger look at relevent candidates.<br>
+:two: Filter by location/portfolio/recommendations<br>
+:three: Contact a candidates via e-mail,sms,chat.<br>
 
 ### Initial Planning
-1. build an html5-css-angularjs web frame
-2. connect framed App to DataBase<br>3.repair and re-design as needed
+:one: Build an html5-css-angularjs web frame<br>
+:two: Connect framed App to DataBase<br>
+:three: Repair and re-design as needed
 
 ### Risk Management
 
@@ -30,13 +33,11 @@ cPanel / Azure servers
 gitHub & WebStorm
 ### Coding Convention
 for now we are focusing on design.
-coding conventions will come later :)
+coding conventions will come later :smile: 
 
 ### Initial Architecture
 SPA combined with MongoDb 
 
 ###Deployment Diagram
 <img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/Images/Project.png" ' width="500" height="403">
-
-
 
