@@ -28,5 +28,5 @@ Project maintainers have the right and responsibility to remove, edit, or reject
 Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by opening an issue or contacting one or more of the project maintainers or via our company e-mail listed below.
 
 ## Team Communication
-Our team will conducts meetings and day-to-day interactions using out gitter-chat (link in main page) , whatsapp group , and emails. 
+Our team will conducts meetings and day-to-day interactions using out gitter-chat (link in main page) , whatsapp group and emails. 
 If you want to conntect us you can do that at activec.madejlm@gmail.com 
