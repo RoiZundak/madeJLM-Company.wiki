@@ -1,35 +1,29 @@
 # Team Page
 
 ## Team Members
-<a href="https://github.com/torvalds">
-<img src="https://avatars3.githubusercontent.com/u/1024025?v=3&s=400" alt="Linus Torvalds" width="100" height="100">
-<a href="https://github.com/douglascrockford">
-<img src="https://avatars0.githubusercontent.com/u/262641?v=3&s=400" alt="Douglas Crockford" width="100" height="100">
-<a href="https://github.com/jeresig">
-<img src="https://avatars1.githubusercontent.com/u/1615?v=3&s=400" alt="John Resig" width="100" height="100">
-<a href="https://github.com/schacon">
-<img src="https://avatars1.githubusercontent.com/u/70?v=3&s=400" alt="Scott Chacon" width="100" height="100">
-<a href="https://github.com/jlord">
-<img src="https://avatars2.githubusercontent.com/u/1305617?v=3&s=400" alt="Jessica Lord" width="100" height="100"><sup>1</sup>
-
+<a href="https://github.com/RoiZundak">
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/roi.jpg" alt="Roi Cohen" width="100" height="100">
+<a href="https://github.com/DavidOhayonSe">
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/david.jpg" alt="David Ohayon" width="100" height="100">
+<a href="https://github.com/moriatu">
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/moria.jpg" alt="Moria Tuchband" width="100" height="100">
+<a href="https://github.com/yuval66">
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/yuval.jpg" alt="Yuval Tzidkihu" width="100" height="100">
+<a href="https://github.com/noyBarak">
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/noy.jpg" alt="Noy Barak" width="100" height="100">
+<br>
 ## Team Diversity
-We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
+This active assiment solution was designed, developed and produced by a multicultural team of various religious and politican beliefs, genders identities, education and work expirence.
+We are 3 man 2 woman , we range in age from 23 to 28 , using diffent operting systems and very different hardware :)
 
 ## Client
-
-### Other stakeholders in the project
-- Course team
+our product was designed for madeJLM a community-based non for profit organization which aims is "connecting, growing and empowering Jerusalem's startup and tech community."
 
 ## Team Values
-
-0. A
-0. B
-0. C
+As contributors and maintainers of this project, we pledge to respect all people who contribute through reporting issues, posting feature requests, updating documentation, submitting pull requests or patches, and other activities.
+Project maintainers have the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned to this Code of Conduct. Project maintainers who do not follow the Code of Conduct may be removed from the project team.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by opening an issue or contacting one or more of the project maintainers or via our company e-mail listed below.
 
 ## Team Communication
-We discuss development at our [gitter channel](https://gitter.im/jce-il/se-class/2016b)
-
-Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
-
-
-<sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github
+Our team will conducts meetings and day-to-day interactions using out gitter-chat (link in main page) , whatsapp grop , and emails. 
+If you want to conntect us you can do that at activec.madejlm@gmail.com 
