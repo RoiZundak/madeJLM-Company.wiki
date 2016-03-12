@@ -12,6 +12,7 @@
 <a href="https://github.com/noyBarak">
 <img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/noy.jpg" alt="Noy Barak" width="100" height="100">
 <br>
+
 ## Team Diversity
 This active assiment solution was designed, developed and produced by a multicultural team of various religious and politican beliefs, genders identities, education and work expirence.
 We are 2 women and 3 men, our age is from 23 to 28.
@@ -19,7 +20,7 @@ Some of us are happiely married some of us single and some in between. One of ou
 In addition to the gender differences and interpersonal , we are using a different operating systems and diverse hardware.
 
 ## Client
-our product was designed for madeJLM a community-based non for profit organization which aims is "connecting, growing and empowering Jerusalem's startup and tech community."
+Our product was designed for madeJLM a community-based non for profit organization which aims is "connecting, growing and empowering Jerusalem's startup and tech community."
 
 ## Team Values
 As contributors and maintainers of this project, we pledge to respect all people who contribute through reporting issues, posting feature requests, updating documentation, submitting pull requests or patches, and other activities.
