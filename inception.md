@@ -35,7 +35,8 @@ coding conventions will come later :)
 ### Initial Architecture
 SPA combined with MongoDb 
 
-![Deployment Diagram](<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/Images/Project.png">)
+###Deployment Diagram
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/Images/Project.png" ' width="500" height="403">
 
 
 
