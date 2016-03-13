@@ -39,5 +39,4 @@ coding conventions will come later :smile:
 SPA combined with MongoDb 
 
 ###Deployment Diagram
-<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/Images/Project.png" ' width="500" height="403">
-
+<img src="madeJLM-Company/Doc/Images/Untitled Diagram.png" ' width="500" height="403">
