@@ -1,13 +1,13 @@
 #Software Requirements Specification
 
 ## Project Information
-Name: madeJLM-Company  
-Team Members:
-* Noy Barak
-* David Ohayon
-* Moria Tuchband
-* Roy cohen
-* Yuval Tsidkiyahu
+* Name: madeJLM-Company  
+* Team Members:    
+    * Noy Barak
+    * David Ohayon
+    * Moria Tuchband
+    * Roy cohen
+    * Yuval Tsidkiyahu
 
 ##Table of Contents
 * Introduction  
