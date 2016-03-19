@@ -27,7 +27,7 @@ Please visit our wiki for furthur project info:
 ### Project Documents
 - [Project Idea](docs/idea.pdf) ([Presentation](docs/idea-slides.pdf))
 - [Project Inception](../../wiki/inception)
-- [Software Requirements Specification](../../wiki/srs)
+- [Software Requirements Specification](../../wiki/SRS)
 - [Software Design Specification](../../wiki/sds)
 - [Organization Facebook page] (https://www.facebook.com/MadeinJLM/?fref=ts)
 
