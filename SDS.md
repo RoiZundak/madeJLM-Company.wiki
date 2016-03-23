@@ -1,7 +1,7 @@
 #Software Design Specification
 
 This document serves us as a documentation, and a guideline to the implementation of our product, and supply a snapshot of the intended system from multiple points of view.    
-We've taken into account the madeJLM requirements and designed the system according to it(hopefully).
+We've taken into account the madeinJLM requirements and designed the system according to it(hopefully).
 
 ## Document Goals
 * **Data Base** - The Db is a very important feature of our product, so we'll work on it after the server is up and running.
@@ -13,6 +13,23 @@ We've taken into account the madeJLM requirements and designed the system accord
 * **Verification Engine** - Build an engine to Verify company users.
 
 ### Main Product Features & Capabilities
+
+|   i   |**Main ability**  |**Description**             | **Risks**                            |         
+| ----- | ------------ | ------------------------------ | ------------------------------------ | 
+|1|MadeinJLM Admin Login| Enabling access to madeinJLM admin to create company admins  |High|
+|2|Company Admin Login  |Enabling access to admin company to create company users      |High|
+|3|Company Users Login  |Enabling access to companies users                            |High|
+|4|Filtering            | Simple company user can filter student by different qualities. can cause empty query  |Low|
+|5|Linkedin Login       | Show Registered students                                     |Low|
+|6|Sending an Email     | Sending mail to choosen students                             |Med|
+|7|DB Access            | When needed to push/pull Data                                |Med|
+|8|Security             | Access from outside to private information                   |High|
+|9|Connection to madeinJLM-Student   |Syncoronization with the client side             |Med|
+|10|Favorite Students  |Enable to save a special students after filtering              |Low|
+ 
+
+
+
 
 ## UML Diagrams
 
