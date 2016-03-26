@@ -14,4 +14,4 @@
 
 ##Change Rating System
 
-### report a bug
+### Report a bug
