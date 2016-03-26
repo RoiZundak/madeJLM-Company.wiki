@@ -33,13 +33,22 @@ We've taken into account the madeinJLM requirements and designed the system acco
 ## UML Diagrams
 
 ### Deployment Diagrams
-![Deployment Diagram](https://github.com/RoiZundak/madeJLM-Company/Doc/UMLs/DeploymentDiagram.png)
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/UMLs/DeploymentDiagram.png" alt="Deployment diagram" width="800" height="500">
 
 ### CRC - Class Diagrams
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/UMLs/crc.png" alt="CRC" width="700" height="500" >
 
-### Behaviour : Sequence Diagrams
+###Sequence Diagrams:
+#### View ALL
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/UMLs/viewAll.png" alt="seqViewAll diagram" width="600" height="300">
+
+#### Add Company
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/UMLs/addCompany.png" alt="seqAdd diagram" width="450" height="300">
+#### Remove Company
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/UMLs/removeCompany.png" alt="seqRemove diagram" width="450" height="300">
 
 ### Persistence
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/UMLs/Persistence .png" alt="Persistence">
 
 ### Non-functional Requirements
 * The login system will provide protections to user's sensitive information.
