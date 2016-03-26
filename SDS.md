@@ -33,6 +33,7 @@ We've taken into account the madeinJLM requirements and designed the system acco
 ## UML Diagrams
 
 ### Deployment Diagrams
+<img src="https://github.com/RoiZundak/madeJLM-Company/Doc/UMLs/DeploymentDiagram.png" alt="Deployment Diagram">
 
 ### CRC - Class Diagrams
 
