@@ -41,6 +41,10 @@ We've taken into account the madeinJLM requirements and designed the system acco
 ### Persistence
 
 ### Non-functional Requirements
+* The login system will provide protections to user's sensitive information.
+* The Login system will also allow different Functionality for all kind of users.
+* Documentation & User manual.
+* Access admin account through the madein-JLM web site.
 
 ### Initial Test Plan
 
