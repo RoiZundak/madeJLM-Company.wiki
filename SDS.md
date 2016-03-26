@@ -31,20 +31,27 @@ We've taken into account the madeinJLM requirements and designed the system acco
  
 
 ## UML Diagrams
-
 ### Deployment Diagrams
+Note: ActiveC works with Angular for UI, cPanel for server management.    
+Our DB & Login will be provided by "MySQL DB".    
+
 <img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/UMLs/DeploymentDiagram.png" alt="Deployment diagram" width="800" height="500">
 
 ### CRC - Class Diagrams
+Note: Our system support different kind of users - MadeinJLM admin, Company Admin and Company Users.    
+"ClientSideLogic" will provide the necessary functionality for sorting&filtering the students according to the default/Custom Rating System.    
 <img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/UMLs/crc.png" alt="CRC" width="700" height="400" >
 
 ###Sequence Diagrams:
 #### View ALL
+Note: this Diagrams represents the process of showing all students relevant to the job from Company Users View. 
 <img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/UMLs/viewAll.png" alt="seqViewAll diagram" width="600" height="300">
 
 #### Add Company
+Note: this Diagrams represents the process of adding a new Company to DB. 
 <img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/UMLs/addCompany.png" alt="seqAdd diagram" width="450" height="300">
 #### Remove Company
+Note: this Diagrams represents the process of removing a Company from the DB. 
 <img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/UMLs/removeCompany.png" alt="seqRemove diagram" width="450" height="300">
 
 ### Persistence
