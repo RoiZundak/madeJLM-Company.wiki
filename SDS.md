@@ -34,9 +34,9 @@ We've taken into account the madeinJLM requirements and designed the system acco
 
 ### Deployment Diagrams
 
-### CRC Cards & Class Diagrams
+### CRC - Class Diagrams
 
-### Behaviour : Sequence and/or State Diagrams
+### Behaviour : Sequence Diagrams
 
 ### Persistence
 
