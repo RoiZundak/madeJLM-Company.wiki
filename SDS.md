@@ -36,7 +36,7 @@ We've taken into account the madeinJLM requirements and designed the system acco
 <img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/UMLs/DeploymentDiagram.png" alt="Deployment diagram" width="800" height="500">
 
 ### CRC - Class Diagrams
-<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/UMLs/crc.png" alt="CRC" width="700" height="500" >
+<img src="https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/UMLs/crc.png" alt="CRC" width="700" height="400" >
 
 ###Sequence Diagrams:
 #### View ALL
@@ -67,7 +67,7 @@ We've taken into account the madeinJLM requirements and designed the system acco
 |5| Lack of space in datastore | 3 | 1  | Market survey | Pay money or be more efficent with our code  |
 |6| Lack of time for complete missions | 3 | 3  | Split the work between the members | Ask for extension  |
 <hr\>
-### user manual
+### [User Manual](https://github.com/RoiZundak/madeJLM-Company/wiki/user-manual)
 
 
 ### Initial Test Plan
