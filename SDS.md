@@ -46,6 +46,11 @@ We've taken into account the madeinJLM requirements and designed the system acco
 * Documentation & User manual.
 * Access admin account through the madein-JLM web site.
 
+### Risk Management
+
+### user manual
+
+
 ### Initial Test Plan
 * Access through different accounts.
 * Add/remove/edit all types of objects.
@@ -53,8 +58,3 @@ We've taken into account the madeinJLM requirements and designed the system acco
 * Sort Students.
 * filter Students.
 * customize rating System.
-
-## Related Documentation
-- [Risk Management](./inception#risk-management)
-- [[user manual]]
-- [[SDS Review Summary]]
