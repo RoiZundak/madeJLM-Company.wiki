@@ -14,7 +14,7 @@ We've taken into account the madeinJLM requirements and designed the system acco
 
 ### Main Product Features & Capabilities
 
-|   i   |**Main ability**  |**Description**             | **Risks**                            |         
+|   *   |**Main ability**  |**Description**             | **Risks**                            |         
 | ----- | ------------ | ------------------------------ | ------------------------------------ | 
 |1|Web application based on a private server using C-panel admin| Unexperienced Web App Programmers|Med|
 |2|multiple companies support| Companies Low participation |Low|
@@ -50,9 +50,12 @@ We've taken into account the madeinJLM requirements and designed the system acco
 
 | * | Risk  | Severity | Probability | Risk prevention | Response |
 |---| ----- | -------- | ----------- | --------------- |--------- |    
-|1| a user bid on an non existing item  |  2   |    1     |   user massage system      |     users will communicate via massages to insure that the current item is valid                  |
-|2| invalid user details | 1  | 1  | strict user authentication  | user will be forced to create a valid user account  | 
-|3| user sells fictitious items | 3 | 1  | users can send complaints go admin | admin can block or remove the user |
+|1|Dissatisfaction of the costumer  |  2   |    1     |  Working in collaboration with the costumer according to what he needs from the software.      |    Modification until certain level                  |
+|2| Invalid user details | 1  | 1  | Strict user authentication  | User will be forced to create a valid user account  | 
+|3| Low security level | 2 | 2  | Using AES encripition built in sqlDB | Contact all users and change passwords |
+|4| Unstable Web Service | 3 | 2  | Testing our code frequently | Constantly aware, always  |
+|5| Lack of space in datastore | 3 | 1  | Market survey | Pay money or be more efficent with our code  |
+|6| Lack of time for complete missions | 3 | 3  | Split the work between the members | Ask for extension  |
 <hr\>
 ### user manual
 
