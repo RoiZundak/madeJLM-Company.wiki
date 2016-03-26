@@ -48,6 +48,12 @@ We've taken into account the madeinJLM requirements and designed the system acco
 
 ### Risk Management
 
+| * | Risk  | risk to project | chance of risk actually accouring | measures taken | action in case of risk accouring |
+|---| ----- | --------------- | --------------------------------- | -------------- |---------------------- |    
+|1| a user bid on an non existing item  |  2   |    1     |   user massage system      |     users will communicate via massages to insure that the current item is valid                  |
+|2| invalid user details | 1  | 1  | strict user authentication  | user will be forced to create a valid user account  | 
+|3| user sells fictitious items | 3 | 1  | users can send complaints go admin | admin can block or remove the user |
+<hr\>
 ### user manual
 
 
