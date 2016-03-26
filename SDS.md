@@ -16,8 +16,8 @@ We've taken into account the madeinJLM requirements and designed the system acco
 
 |   i   |**Main ability**  |**Description**             | **Risks**                            |         
 | ----- | ------------ | ------------------------------ | ------------------------------------ | 
-|1|Unexperienced Web App Programmers| Junior in web apllication|Med|
-|2|Low participation of companies|  In the first run of the project can be low participation                         |Low|
+|1|Web application based on a private server using C-panel admin| Unexperienced Web App Programmers|Med|
+|2|multiple companies support| Companies Low participation |Low|
 |3|MadeinJLM Admin Login| Enabling access to madeinJLM admin to create company admins  |High|
 |4|Company Admin Login  |Enabling access to admin company to create company users      |High|
 |5|Company Users Login  |Enabling access to companies users                            |High|
@@ -29,9 +29,6 @@ We've taken into account the madeinJLM requirements and designed the system acco
 |11|Connection to madeinJLM-Student   |Syncoronization with the client side             |Med|
 |12|Favorite Students  |Enable to save a special students after filtering              |Low|
  
-
-
-
 
 ## UML Diagrams
 
