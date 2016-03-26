@@ -47,6 +47,12 @@ We've taken into account the madeinJLM requirements and designed the system acco
 * Access admin account through the madein-JLM web site.
 
 ### Initial Test Plan
+* Access through different accounts.
+* Add/remove/edit all types of objects.
+* Show all Students.
+* Sort Students.
+* filter Students.
+* customize rating System.
 
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
