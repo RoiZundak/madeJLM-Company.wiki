@@ -9,7 +9,7 @@ We will use [BDS-3](https://opensource.org/licenses/BSD-3-Clause) licence with s
 
 ####Details About Libaries:
 In the repository you will find the following folders:    
-SDF Folder containing  relevnt ducumention about the project, as well as a prototype folder named "Mockup"    
+SDF Folder containing  relevant ducumention about the project, as well as a prototype folder named "Mockup"    
 Some UMLs and IMG and our project vision and SRS file.    
 ActiveC folder containing:    
 1.  dist-Has the latest version of our project.    
@@ -26,7 +26,8 @@ Make your changes and RUN.
 If you would like to merge it with our version-Contact us at: activeC.madeJLM@Gmail.com for more info.    
 **Please do not commit to the main branch** before talking with us.
 ####Bugs:    
-Our Bugs list seets in this repository **issues** you can also see them in [huboard].(https://huboard.com/RoiZundak/madeJLM-Company#/milestones)    
-To be assined for a bug/issue please contact us via mail(see above).
+Our Bugs list seets in this repository **issues** you can also see them in [huboard]
+(https://huboard.com/RoiZundak/madeJLM-Company#/milestones).        
+To be assigned for a bug/issue please contact us via mail(see above).
 
 
