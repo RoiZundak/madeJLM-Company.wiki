@@ -6,4 +6,4 @@
 
 ###[User-Manual](https://github.com/RoiZundak/madeJLM-Company/wiki/user-manual)
 
-###Developers Manual
+###[Developers Manual](https://github.com/RoiZundak/madeJLM-Company/wiki/Developer-Manual)
