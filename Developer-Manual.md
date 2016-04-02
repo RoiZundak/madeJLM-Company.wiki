@@ -25,5 +25,8 @@ Pick the version of the project that you want to work on(Extract if it's an old 
 Make your changes and RUN.    
 If you would like to merge it with our version-Contact us at: activeC.madeJLM@Gmail.com for more info.    
 **Please do not commit to the main branch** before talking with us.
-####Bugs:
+####Bugs:    
+Our Bugs list seets in this repository **issues** you can also see them in [huboard].(https://huboard.com/RoiZundak/madeJLM-Company#/milestones)    
+To be assined for a bug/issue please contact us via mail(see above).
+
 
