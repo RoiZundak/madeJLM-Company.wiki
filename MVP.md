@@ -3,9 +3,11 @@
 ###Iteration Goals:
 In this Iteration, we create a minimum viable product .
 This initial product,contain the main features and functionalities:
-* Sign-up
-* Sign-in
-* Forgot password
+* Building skeleton 
+* Connecting to the database
+* Retrieval all students data from database
+* Retrieval Specifically student Data from database
+* Basic data query and filtering from the database
  
 After this iteraion the client will be able to check our initial product and give feedback.
 
@@ -17,6 +19,11 @@ The whole team.
 * [HuBoard - Visual Issues Board](https://huboard.com/RoiZundak/madeJLM-Company/#/milestones)
 
 ###Accumulated Completion Points:
+* Login
+* Logout
+* Forgot password
+* Create company user
+* 
 
 ###Tests:
 We tested our code using manual testing. Depending on these tests ,we changed and amended the code.
