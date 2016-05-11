@@ -19,11 +19,13 @@ The whole team.
 * [HuBoard - Visual Issues Board](https://huboard.com/RoiZundak/madeJLM-Company/#/milestones)
 
 ###Accumulated Completion Points:
-* Login
-* Logout
-* Forgot password
-* Create company user
-* 
+|     |  |                 
+| ------------ | ------------------------------ |
+|Login|8|
+|Logout|5|
+|Forgot password|5|
+|Create template company user|8|
+|Giving madeinjlm Admin permissions for Add/Remove company user|13|
 
 ###Tests:
 We tested our code using manual testing. Depending on these tests ,we changed and amended the code.
