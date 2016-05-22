@@ -38,6 +38,8 @@ Total points: 60
 We tested our code using manual testing. Depending on these tests ,we changed and amended the code.
 
 ###Iteration Conclusion:
+* All tasks were completed.
+* ״Login״ task was much more complicated than we expected.
 
 ###Next Iteration:
 [https://github.com/RoiZundak/madeJLM-Company/wiki/HLB&SUF](Iteration 3)
