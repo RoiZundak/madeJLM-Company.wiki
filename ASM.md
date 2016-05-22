@@ -25,8 +25,17 @@ The whole team.
 ###Screenshot After Iteration:
 
 ###Accumulated Completion Points:
+| | |                 
+|-------------|----------------- |
+|Add User|8|
+|Remove User|5|
+|Passing to Client-Side|13|
+|Add filter function|13|
+|Giving madeinjlm Admin permissions for Add/Remove company user|21|
+Total points: 60
 
 ###Tests:
+We tested our code using manual testing. Depending on these tests ,we changed and amended the code.
 
 ###Iteration Conclusion:
 
