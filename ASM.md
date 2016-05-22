@@ -1,7 +1,17 @@
 #**Adding Some Meat**
 
 ###Iteration Goals:
- 
+ In this Iteration, We focused on users management. This iteration contains the following tasks:
+* Create users table
+* Log-in
+* Log-out
+* Forget password
+
+In addition, Although it does not belong to the current iteration, we enable to handle this tasks:
+* Hashing password using md5 
+* Preparation for prevention brute attacks
+* Create ADMIN page
+
 ###Iteration Roles:
 The whole team.
 
