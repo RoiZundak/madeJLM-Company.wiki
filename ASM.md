@@ -11,6 +11,8 @@ In addition, Although it does not belong to the current iteration, we enable to 
 * Hashing password using md5 
 * Preparation for prevention brute attacks
 * Create ADMIN page
+* Add Company
+* Remove Company
 
 ###Iteration Roles:
 The whole team.
@@ -27,18 +29,19 @@ The whole team.
 ###Accumulated Completion Points:
 | | |                 
 |-------------|----------------- |
-|Add User|8|
-|Remove User|5|
+|Forget password|8|
+|create JOBS table|5|
 |Passing to Client-Side|13|
 |Add filter function|13|
+|Add sort function According to client demand|13|
 |Giving madeinjlm Admin permissions for Add/Remove company user|21|
-Total points: 60
+Total points:73
 
 ###Tests:
 We tested our code using manual testing. Depending on these tests ,we changed and amended the code.
 
 ###Iteration Conclusion:
-* All tasks were completed.
+* we have failed in the "Forget password" task. this task moving to iteration 3.  
 * ״Login״ task was much more complicated than we expected.
 
 ###Next Iteration:
