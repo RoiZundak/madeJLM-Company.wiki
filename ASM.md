@@ -6,13 +6,12 @@
 * Log-in
 * Log-out
 * Forget password
+* Giving madeinjlm Admin permissions for Add/Remove company user	
 
 In addition, Although it does not belong to the current iteration, we enable to handle this tasks:
 * Hashing password using md5 
 * Preparation for prevention brute attacks
 * Create ADMIN page
-* Add Company
-* Remove Company
 
 ###Iteration Roles:
 The whole team.
