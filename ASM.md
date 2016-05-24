@@ -29,12 +29,11 @@ The whole team.
 | | |                 
 |-------------|----------------- |
 |Forget password|8|
-|create JOBS table|5|
 |Passing to Client-Side|13|
 |Add filter function|13|
 |Add sort function According to client demand|13|
 |Giving madeinjlm Admin permissions for Add/Remove company user|21|
-Total points:73
+Total points:68
 
 ###Tests:
 We tested our code using manual testing. Depending on these tests ,we changed and amended the code.
