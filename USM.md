@@ -1,4 +1,4 @@
-#**Adding Some Meat**
+#**User management**
 
 ###Iteration Goals:
  In this Iteration, We focused on users management. This iteration contains the following tasks:
