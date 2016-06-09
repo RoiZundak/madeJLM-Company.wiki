@@ -1,4 +1,4 @@
-#**soon....**
+#**User Info & skills**
 
 ###Iteration Goals:
 
