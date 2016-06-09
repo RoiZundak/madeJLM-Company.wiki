@@ -1,6 +1,8 @@
 #**User Info & skills**
 
 ###Iteration Goals:
+On this Iteration we focused in showing student personal info and his skills.
+we allowed the Companies to filter students according to their skills and to their time period of experience. 
 
 ###Iteration Roles:
 
