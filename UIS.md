@@ -27,6 +27,8 @@ we allowed the Companies to filter students according to their skills and to the
 
 * [Yuval did code review on Roi's code](https://github.com/RoiZundak/madeJLM-Company/commit/8df24788027785f1d62d59a5a42674a4189ecc2d)
 
+* [Moria did code review on Yuval's code](https://github.com/RoiZundak/madeJLM-Company/commit/ab3c6beb52d14d76208918b6ec0a15b63c5db4ad)
+
 
 ###Next Iteration:
 [Iteration 4] (https://github.com/RoiZundak/madeJLM-Company/wiki/SNF)
