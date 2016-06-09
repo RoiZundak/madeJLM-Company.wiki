@@ -23,6 +23,8 @@ we allowed the Companies to filter students according to their skills and to the
 ###Iteration Conclusion:
 
 ###Code Revivew:
+* [Noy did code review on David's code](https://github.com/RoiZundak/madeJLM-Company/commit/a0be4665ee30bd1a331ee9a2e9b7cd8a46e6d073)
+
 * [Roi did code review on Noy's code](https://github.com/RoiZundak/madeJLM-Company/commit/4ee5676dab4293625efe3e37013508ccbaed690e)
 
 * [Yuval did code review on Roi's code](https://github.com/RoiZundak/madeJLM-Company/commit/8df24788027785f1d62d59a5a42674a4189ecc2d)
