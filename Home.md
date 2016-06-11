@@ -20,7 +20,8 @@ This project is developed as part of the requirements for a [software engineerin
 
 Please visit our wiki for furthur project info: 
 
-### [User Manual](../../wiki/user-manual)
+### [User Manual-Companies](https://github.com/RoiZundak/madeJLM-Company/wiki/user-manual)
+### [User Manual-Developers](https://github.com/RoiZundak/madeJLM-Company/wiki/user-manualD)
 
 ### [Team Page](../../wiki/team)
 
