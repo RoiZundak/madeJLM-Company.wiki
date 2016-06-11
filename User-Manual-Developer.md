@@ -17,15 +17,15 @@ On this file you can see:
 **comp_sql_querys.php**
 *On this file you can see all our logic of the web,first we connect to our DB, after it you can see all the functions:
 there is some functions with SQL quires for example,simple query is to filter by who have linkedin:
-**SELECT * FROM student WHERE linkedin<>'' ORDER BY profile_strength DESC**.
+SELECT * FROM student WHERE linkedin<>'' ORDER BY profile_strength DESC.
 *you can see also the **profile_strength** the is the weight function for all student, each student have his own grade for it, in this PHP file we have 12 function, if u want you can see inside.
 
 * **css Folder:**
-*In this folder we have 3 CSS files, most important is the **main.css**.
+In this folder we have 3 CSS files, most important is the main.css.
 * **img Folder:**
-*In this folder we have all the image files, our profile pictures,logo and more..
+In this folder we have all the image files, our profile pictures,logo and more..
 * **js Folder:**
-*In this folder we have just one javascript file, all the directions 
+In this folder we have just one javascript file, all the directions.
 
 
 
