@@ -18,3 +18,5 @@ No Need!, all you need to do is to Register (see above).
 
 ### Report a bug
 If you find some Bugs/Issues you can either reported through "[github Issues](https://github.com/RoiZundak/madeJLM-Company/issues)" or through our Mail: activec.madejlm@gmail.com
+### FAQ
+You have some issue? just [click](http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/faq)
