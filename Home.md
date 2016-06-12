@@ -35,5 +35,5 @@ Please visit our wiki for furthur project info:
 - [Iteration 0 - ZFR](https://github.com/RoiZundak/madeJLM-Company/wiki/ZFR)
 - [Iteration 1 - MVP](https://github.com/RoiZundak/madeJLM-Company/wiki/MVP)
 - [Iteration 2 - USM](https://github.com/RoiZundak/madeJLM-Company/wiki/USM)
-- [Iteration 3 - UIS](https://github.com/RoiZundak/madeJLM-Company/wiki/UIS)
+- [Iteration 3 - SIS](https://github.com/RoiZundak/madeJLM-Company/wiki/SIS)
 - [Iteration 4 - FTC](https://github.com/RoiZundak/madeJLM-Company/wiki/FTC)
