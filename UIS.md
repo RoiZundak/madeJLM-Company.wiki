@@ -28,15 +28,27 @@ All group members worked together to accomplish all iteration tasks .
 ![](https://github.com/RoiZundak/madeJLM-Company/blob/master/SDF-Software%20Ducument%20Folder/Images/UIS/after_iter_3.png?raw=true)
 
 ###Accumulated Completion Points:
-| | |                 
-|-------------|----------------- |
+| | |         
+|-------------|----------------- |        
+|Adjusting resolutions|8|
+|Match the student's side design|13|
+|Test - Contact us|3|
+|Test - blocking user|3|
+|Test - Login & Remember me|3|
+|Test - show Student's info correctly|3|
+|Test - Skill function with years|5|
+|Test - try all kind of browsers|5|
+Total points:70
 
 ###Tests:
-
+We tested our code using manual testing. Depending on these tests ,we changed and amended the code.
 
 ###Iteration Conclusion:
+* We have achieved all Iteration's tasks.
+* we Improve our first idea of the "filter function" - now our companies can filtration student's according their skills and period of experience.
+* Our project is divided into two groups. On this iteration we had to cooperated and help each other. Our group was dependent on  the second group progress.
 
-###Code Revivew:
+###Code Revivew's:
 * [Noy did code review on David's code](https://github.com/RoiZundak/madeJLM-Company/commit/a0be4665ee30bd1a331ee9a2e9b7cd8a46e6d073)
 
 * [Roi did code review on Noy's code](https://github.com/RoiZundak/madeJLM-Company/commit/4ee5676dab4293625efe3e37013508ccbaed690e)
