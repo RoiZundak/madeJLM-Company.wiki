@@ -3,15 +3,29 @@
 ###Iteration Goals:
 On this Iteration we focused in showing student personal info and his skills.
 we allowed the Companies to filter students according to their skills and to their time period of experience. 
+This iteration contains the following tasks:
+
+* Forget password
+* Add  skills filter function
+* Add skills by years filter function
+* Add sort function According to client demand
+* Giving madeinjlm Admin permissions for Add/Remove company user
+* Giving madeinjlm Admin permissions for Add/Remove Student
+
+One task was "Passing to Client-Side". During the iteration, we found out there is no need for this task.
 
 ###Iteration Roles:
+All group members worked together to accomplish all iteration tasks .
 
 ###Iteration Current Tasks:
 * [Open issues](https://github.com/RoiZundak/madeJLM-Company/issues)    
 * [HuBoard - Visual Issues Board](https://huboard.com/RoiZundak/madeJLM-Company/#/milestones)
 
 ###Screenshot before Iteration:
-![](https://raw.githubusercontent.com/RoiZundak/madeJLM-Company/master/SDF-Software%20Ducument%20Folder/Images/ASM/צילום%20מסך%202016%E2%80%8F.05%E2%80%8F.24%20ב%E2%80%8F.19.57.15.png)
+![](https://github.com/RoiZundak/madeJLM-Company/blob/master/SDF-Software%20Ducument%20Folder/Images/UIS/before_iter_3.png?raw=true)
+
+###Screenshot after Iteration:
+![](https://github.com/RoiZundak/madeJLM-Company/blob/master/SDF-Software%20Ducument%20Folder/Images/UIS/after_iter_3.png?raw=true)
 
 ###Accumulated Completion Points:
 | | |                 
