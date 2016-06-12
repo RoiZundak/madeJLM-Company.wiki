@@ -36,4 +36,4 @@ Please visit our wiki for furthur project info:
 - [Iteration 1 - MVP](../MVP)
 - [Iteration 2 - USM](../USM)
 - [Iteration 3 - UIS](../UIS)
-- [Iteration 4 - FTC](../FTC)
+- [Iteration 4 - FTC](https://github.com/RoiZundak/madeJLM-Company/wiki/FTC)
