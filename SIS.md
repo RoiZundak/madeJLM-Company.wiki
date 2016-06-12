@@ -1,4 +1,4 @@
-#**User Info & skills**
+#**Student's Info & skills**
 
 ###Iteration Goals:
 On this Iteration we focused in showing student personal info and his skills.
