@@ -48,7 +48,7 @@ We tested our code using manual testing. Depending on these tests ,we changed an
 * we Improve our first idea of the "filter function" - now our companies can filtration student's according their skills and period of experience.
 * Our project is divided into two groups. On this iteration we had to cooperated and help each other. Our group was dependent on  the second group progress.
 
-###Code Revivews:
+###Code Reviews:
 * [Noy did code review on David's code](https://github.com/RoiZundak/madeJLM-Company/commit/a0be4665ee30bd1a331ee9a2e9b7cd8a46e6d073)
 
 * [Roi did code review on Noy's code](https://github.com/RoiZundak/madeJLM-Company/commit/4ee5676dab4293625efe3e37013508ccbaed690e)
