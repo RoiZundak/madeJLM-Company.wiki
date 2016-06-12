@@ -32,8 +32,8 @@ Please visit our wiki for furthur project info:
 - [Organization Facebook page] (https://www.facebook.com/MadeinJLM/?fref=ts)
 
 ### Iteration Pages
-- [Iteration 0 - ZFR](../ZFR)
-- [Iteration 1 - MVP](../MVP)
-- [Iteration 2 - USM](../USM)
-- [Iteration 3 - UIS](../UIS)
+- [Iteration 0 - ZFR](https://github.com/RoiZundak/madeJLM-Company/wiki/ZFR)
+- [Iteration 1 - MVP](https://github.com/RoiZundak/madeJLM-Company/wiki/MVP)
+- [Iteration 2 - USM](https://github.com/RoiZundak/madeJLM-Company/wiki/USM)
+- [Iteration 3 - UIS](https://github.com/RoiZundak/madeJLM-Company/wiki/UIS)
 - [Iteration 4 - FTC](https://github.com/RoiZundak/madeJLM-Company/wiki/FTC)
