@@ -11,7 +11,7 @@ This iteration contains the following tasks:
 * Add sort function According to client demand
 * Giving madeinjlm Admin permissions for Add/Remove company user
 * Giving madeinjlm Admin permissions for Add/Remove Student
-* Add block user after 5 attemps
+* Add block user after 5 attemps.
 One task was "Passing to Client-Side". During the iteration, we found out there is no need for this task.
 
 ###Iteration Roles:
