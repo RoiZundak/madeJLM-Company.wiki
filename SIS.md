@@ -6,13 +6,13 @@ we allowed the Companies to filter students according to their skills and to the
 This iteration contains the following tasks:
 
 * Forget password
-* Add  skills filter function
-* Add skills by years filter function
-* Add sort function According to client demand
-* Giving madeinjlm Admin permissions for Add/Remove company user
-* Giving madeinjlm Admin permissions for Add/Remove Student
+* Add  skills filter function.
+* Add skills by years filter function.
+* Add sort function According to client demand.
+* Giving madeinjlm Admin permissions for Add/Remove company user.
+* Giving madeinjlm Admin permissions for Add/Remove Student.
 * Add block user after 5 attemps.
-One task was "Passing to Client-Side". During the iteration, we found out there is no need for this task.
+* One task was "Passing to Client-Side". During the iteration, we found out there is no need for this task.
 
 ###Iteration Roles:
 All group members worked together to accomplish all iteration tasks .
