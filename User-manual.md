@@ -1,4 +1,4 @@
-<h1>User Manual - Company Users</h1>
+<h1>User Manual</h1>
 
 ##About ActiveC
 ActiveC is a programmers Team-based non-profit organization, 
