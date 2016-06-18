@@ -20,20 +20,20 @@ This project is developed as part of the requirements for a [software engineerin
 
 Please visit our wiki for furthur project info: 
 
-### [User Manual](../../wiki/user-manual)
+### [User Manual](../user-manual)
 
-### [Team Page](../../wiki/team)
+### [Team Page](../team)
 
 ### Project Documents
 - [Project Idea](SDF-Software Ducument Folder/First_presentation.pptx)
-- [Project Inception](../../wiki/inception)
-- [Software Requirements Specification](../../wiki/srs)
-- [Software Design Specification](../../wiki/sds)
+- [Project Inception](../inception)
+- [Software Requirements Specification](../srs)
+- [Software Design Specification](../sds)
 - [Organization Facebook page] (https://www.facebook.com/MadeinJLM/?fref=ts)
 
 ### Iteration Pages
-- [Iteration 0 - ZFR](https://github.com/RoiZundak/madeJLM-Company/wiki/ZFR)
-- [Iteration 1 - MVP](https://github.com/RoiZundak/madeJLM-Company/wiki/MVP)
-- [Iteration 2 - USM](https://github.com/RoiZundak/madeJLM-Company/wiki/USM)
-- [Iteration 3 - SIS](https://github.com/RoiZundak/madeJLM-Company/wiki/SIS)
-- [Iteration 4 - FTC](https://github.com/RoiZundak/madeJLM-Company/wiki/FTC)
+- [Iteration 0 - ZFR](../ZFR)
+- [Iteration 1 - MVP](../MVP)
+- [Iteration 2 - USM](../USM)
+- [Iteration 3 - SIS](../SIS)
+- [Iteration 4 - FTC](../FTC)
