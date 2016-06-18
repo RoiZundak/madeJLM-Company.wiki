@@ -14,7 +14,7 @@ Once you are Registered, you will be provided with a link to our app.
 
 ### Registration
 Only Jerusalem based company's can use our services.
-Please use one of the many options in the [Contact Us page](https://http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/contact) in our website , and ask to be registered. 
+Please use one of the many options in the [Contact Us page](https://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/contact) in our website , and ask to be registered. 
 Made in JLM Organization will be happy to provide you. 
 As of today, we offer our services for FREE :).
 
@@ -24,7 +24,7 @@ As of today, we offer our services for FREE :).
 
 ### login 
 Once the Registration is done and you have the necessary permissions, just enter your User name and Password in 
-the [login](http:\\http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/login) page.
+the [login](http:/job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/login) page.
 
 ### Install
 No Need!, all you need to do is to Register (see above).
@@ -35,7 +35,7 @@ If you find a bug or just want to criticize and give us some tips
 you have 3 ways to do it:
 * "[github Issues](https://github.com/RoiZundak/madeJLM-Company/issues)"
 * through our Mail: activec.madejlm@gmail.com
-* through the [Contact Us](https://http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/contact) page
+* through the [Contact Us](https://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/contact) page
 
 ### FAQ
 You have some issue? just [click](http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/faq)
