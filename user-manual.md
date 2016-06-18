@@ -23,7 +23,8 @@ As of today, we offer our services for FREE :).
 * a link to our app will be sent to you 
 
 ### login 
-Once you have the necessary permissions, just enter your User name and Password.
+Once the Registration is done and you have the necessary permissions, just enter your User name and Password in 
+the [login](http:\\http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/login) page.
 
 ### Install
 No Need!, all you need to do is to Register (see above).
