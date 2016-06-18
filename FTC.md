@@ -39,3 +39,5 @@ We tested our code using manual testing. Depending on these tests ,we changed an
 ###Iteration Conclusion:
 * All tasks were achieved.
 * We had a conversation with the client about the browsers support. Finally it was decided that we should support only in chrome.
+
+###Project Summary:
