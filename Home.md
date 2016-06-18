@@ -25,7 +25,7 @@ Please visit our wiki for furthur project info:
 ### [Team Page](../team)
 
 ### Project Documents
-- [Project Idea](SDF-Software Ducument Folder/First_presentation.pptx)
+- [Project Idea](https://github.com/RoiZundak/madeJLM-Company/blob/master/SDF-Software%20Ducument%20Folder/First_presentation.pptx)
 - [Project Inception](../inception)
 - [Software Requirements Specification](../srs)
 - [Software Design Specification](../sds)
