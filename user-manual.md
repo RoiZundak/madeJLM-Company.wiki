@@ -14,7 +14,7 @@ Once you are Registered, you will be provided with a link to our app.
 
 ### Registration
 Only Jerusalem based company's can use our services.
-Please use one of the many options in the Contact Us page, and ask to be registered. 
+Please use one of the many options in the "[Contact Us page](https://http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/contact" in our website , and ask to be registered. 
 Made in JLM Organization will be happy to provide you. 
 As of today, we offer our services for FREE :).
 
