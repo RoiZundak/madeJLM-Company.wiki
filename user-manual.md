@@ -29,7 +29,13 @@ the [login](http:\\http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/login
 ### Install
 No Need!, all you need to do is to Register (see above).
 
-### Report a bug
-If you find some Bugs/Issues you can either reported through "[github Issues](https://github.com/RoiZundak/madeJLM-Company/issues)" or through our Mail: activec.madejlm@gmail.com
+### Report a bug and give us tips \ Review
+Since this it is one first experience, we will be glad to accept criticism so 
+If you find a bug or just want to criticize and give us some tips
+you have 3 ways to do it:
+* "[github Issues](https://github.com/RoiZundak/madeJLM-Company/issues)"
+* through our Mail: activec.madejlm@gmail.com
+* through the [Contact Us](https://http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/contact) page
+
 ### FAQ
 You have some issue? just [click](http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/faq)
