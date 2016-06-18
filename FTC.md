@@ -12,8 +12,10 @@ This iteration contains the following tasks:
 
 Testing:
 * Test - Contact us
-* Test - blocking user
-* Test - Login & Remember me
+* Test - forget password (Company user + Admin user)
+* Test - blocking user from entering main
+* Test - blocking user after many entrance attempts
+* Test - Login & Remember me (Company user + Admin user)
 * Test - show Student's info correctly
 * Test - Skill function with years
 * Test - try all kind of browsers
