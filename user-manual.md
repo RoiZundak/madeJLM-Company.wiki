@@ -1,7 +1,13 @@
 <h1>User Manual - Company Users</h1>
 
 ##About ActiveC
-The product is an active assignment solution. it's purpose is to improve job-searching for Hi-tech Students and Companies in Jerusalem.     
+ActiveC is a programmers Team-based non-profit organization, 
+established in 2016 by Moria Tuchband, Noy Barak Gozlan, Roi Cohen, David Ohayon and Yuval Tsidkiyahu.
+
+ActiveC product is a new concept for job search.
+The product is an active assignment solution. it's purpose is to improve job-searching for Hi-tech Students and Companies in Jerusalem.    
+ActiveC uses an algorithm that can help the companies to find the highest available matching students according to their job description and skills required.
+ 
 The product will work in the Internet environment optimized for all browsers on desktop computers and laptops.
 Once you are Registered, you will be provided with a link to our app. 
 
