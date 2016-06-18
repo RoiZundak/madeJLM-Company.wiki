@@ -3,6 +3,7 @@
 ###Iteration Goals:
 This iteration contains the following tasks:
 
+* Add features to Admin page according to client demand.
 * Adjusting resolutions
 * Match the student's side design
 * Test - Contact us
@@ -23,11 +24,6 @@ All group members worked together to accomplish all iteration tasks .
 ![](https://github.com/RoiZundak/madeJLM-Company/blob/master/SDF-Software%20Ducument%20Folder/Images/UIS/after_iter_3.png?raw=true)
 
 ###Screenshot after Iteration:
-
-
-###Accumulated Completion Points:
-| | |         
-|-------------|----------------- |        
 
 ###Tests:
 We tested our code using manual testing. Depending on these tests ,we changed and amended the code.
