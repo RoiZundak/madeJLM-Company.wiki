@@ -13,6 +13,11 @@ The product will work in the Internet environment optimized for all browsers on 
 Once you are Registered, you will be provided with a link to our app. 
 
 ### Registration
+Only Jerusalem based company's can use our services.
+Please use one of the many options in the Contact Us page, and ask to be registered. 
+Made in JLM Organization will be happy to provide you. 
+As of today, we offer our services for FREE :).
+
 * Registrar for the service through MadeInJLM web-site (links below)    
 * Ask for Permissions from your Company representative    
 * a link to our app will be sent to you 
