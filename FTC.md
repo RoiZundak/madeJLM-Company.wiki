@@ -1,11 +1,16 @@
 #**Final's Tests & Code cleanup**
 
 ###Iteration Goals:
+On this iteration we focused on Testing and bug fixes.
 This iteration contains the following tasks:
 
-* Add features to Admin page according to client demand.
+* Show relevent info on Admin page according to client demand
+* Add "Remember me" feature to Admin user
+* Add "forget password" feature to Admin user
 * Adjusting resolutions
 * Match the student's side design
+
+Testing:
 * Test - Contact us
 * Test - blocking user
 * Test - Login & Remember me
@@ -14,7 +19,7 @@ This iteration contains the following tasks:
 * Test - try all kind of browsers
 
 ###Iteration Roles:
-All group members worked together to accomplish all iteration tasks .
+All group members worked together to accomplish all iteration tasks.
 
 ###Iteration Current Tasks:
 * [Open issues](https://github.com/RoiZundak/madeJLM-Company/issues)    
@@ -24,8 +29,11 @@ All group members worked together to accomplish all iteration tasks .
 ![](https://github.com/RoiZundak/madeJLM-Company/blob/master/SDF-Software%20Ducument%20Folder/Images/UIS/after_iter_3.png?raw=true)
 
 ###Screenshot after Iteration:
+![](https://github.com/RoiZundak/madeJLM-Company/blob/master/SDF-Software%20Ducument%20Folder/Images/FTC/after_iter.png?raw=true)
 
 ###Tests:
 We tested our code using manual testing. Depending on these tests ,we changed and amended the code.
 
 ###Iteration Conclusion:
+* All tasks were achieved.
+* We had a conversation with the client about the browsers support. Finally it was decided that we should support only in chrome.
