@@ -42,4 +42,14 @@ We tested our code using manual testing. Depending on these tests ,we changed an
 
 ###Project Summary:
 ####Main lessons we've learned:
-*The requirements stage - in this stage we have written all the requirements we need for developing and for the software itself. This stage is extremely important, because eventually, this is a list of things needed to be considered while developing the software, and it divided to several types: technical, developing environment: those things are important for the developers so they will know in what platforms to use, what languages, what technics etc. Plus, features: what features the customer wants, so we will know how to divide the iterations in the ZFR, and to get the first clue of what the size of the software is. This is a critical stage. The review in class gave us comments, and a direction on how to plan the project. We got comments on user-stories and use-cases. After the review, we sat down again on our SRS document and improved it so the use cases will be more effective and relevant, and he user-stories will be more comprehensive. We've learned a lot on how a project should be started by that stage.
+* The requirements stage - in this stage we had the most integration with our client, building and writing the specification documents.
+We formulated the customer requirements and implemented his specification to the characterization documents.
+We had some technical exceptions like number of users for the system, developing environment, developing languages and database type, due to the dynamism of the project some of our expectations turned out to be false.
+
+* Working with the customer - We had several meeting with our customer, showing our work that has been done and the progress we have made. Those meeting were helpful because we always get feedback positive or negative. The costumer was very accurate and gave us specific features list every time we met.
+
+* Working with the other team - The 2 teams worked together in parallel .
+One for the companies part, us, and one for the students part.
+it's was kind of difficult to work that way, because we were depended on them in a lot of stages.
+
+   
