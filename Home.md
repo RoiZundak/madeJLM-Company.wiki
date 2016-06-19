@@ -21,6 +21,7 @@ This project is developed as part of the requirements for a [software engineerin
 Please visit our wiki for furthur project info: 
 
 ### [User Manual](../user-manual)
+### [Developer Manual] (../developer-manual)
 
 ### [Team Page](../team)
 
