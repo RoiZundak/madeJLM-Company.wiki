@@ -52,4 +52,6 @@ We had some technical exceptions like number of users for the system, developing
 One for the companies part, us, and one for the students part.
 it's was kind of difficult to work that way, because we were depended on them in a lot of stages.
 
+
+####What worked, and what didn't
    
