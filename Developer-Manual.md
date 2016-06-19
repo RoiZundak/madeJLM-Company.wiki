@@ -1,14 +1,18 @@
-<h1>Developer Users</h1>
+<h1>Developer Menual</h1>
 
 ##About ActiveC
 The product is an active assignment solution. it's purpose is to improve job-searching for Hi-tech Students and Companies in Jerusalem.     
 The product will work in the Internet environment optimized for all browsers on desktop computers and laptops.
 Once you are Registered, you will be provided with a link to our app. 
 
+### main concepts you need to know : 
+* languages: Html5, javascript (jquery prefred), Bootstrap (collapse functionalty mainly), Ajax (XmlHttp), php, and SQL(mySql syntax).    
+* Anjularjs at a basic level (re-touting and ng-views/scopes)
+* client-server configuration. 
 
 ###Libaries
-All the project sit's on:
-* **ActiveC** Folder --> **V0.1** Folder --> Finaly you can go to **index.html** file.
+All the project sit's in:
+* **ActiveC** Folder --> **V0.1** Folder here is a breakdown...
 
 * **V.01 Folder**    
 this is the main code folder, it contains all the below folders, and also these files:      
@@ -16,9 +20,9 @@ Our **Font** it's free font that we download from the internet -> **Quicksand-Re
 Our favicon icon -> **favicon-96x96.png**.    
 Our Licence -> "LICENCE".    
 Our one-time loaded page-> "index.html" in it you can see :
-* All the includes for our website(see list below).
-* Angularjs ng-views for header, footer, and main partitial sections.
-* As this is the main page , you can see here that we block non-Chrome browsers.
+  * All the includes for our website(see list below).
+  * Angularjs ng-views for header, footer, and main partitial sections.
+  * As this is the main page , you can see here that we block non-Chrome browsers.
 
 * **css Folder:**
 In this folder we have 1 CSS file,named "main.css" , all of our css code is in there.
