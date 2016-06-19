@@ -40,7 +40,8 @@ In this folder we have all the pages that are visiable to Admins. these include 
 ###comp_sql_querys.php
 * On this file you can see all our logic of the website,first we connect to our DB, after it you can see all the functions    
 * We have a total of 19 function,listed below.
-* Each function that involves cnnecting to the DB, should be writen here , if you must, use Xmlhhtp object to call them.    * Please do not change any function number-id as it may cause the function to fail.  
+* Each function that involves cnnecting to the DB, should be writen here , if you must, use Xmlhhtp object to call them.    
+* Please do not change any function number-id as it may cause the function to fail.  
 * Function list: 
   * function 1 = show student id .receives the id of the student in the $_GET method, should be named 'q'.
   * function 3 = filter linkedin,return all the students that inserted a linkedin link, dosen't receive parameters.
