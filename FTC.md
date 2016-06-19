@@ -64,9 +64,9 @@ which meant we had to upload our code to a sever which made the logical work a l
 
 ####Tools 
 * At first we started working with "WebStorm" as our main platform, but very fast we upgraded to "PhpStorm", a variant of the previous which was more compatible to our needs.
-* version control
-* languages
-* external 
+* As a version control system, we used "Github".
+* languages :HTML5, JavaScript, php and sql
+* external extensions : JQuery, AngularJs, Bootstrap, Ajax and SweetAlert
 
     
    
