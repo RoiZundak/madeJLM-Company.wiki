@@ -54,4 +54,14 @@ it's was kind of difficult to work that way, because we were depended on them in
 
 
 ####What worked, and what didn't
+* things that have worked     
+we were team of five developers - it's was the first time we have worked in this way - it's was a great experience and we learn a lot about working in a group.     
+we used the agile methodology for the first time - it was great to implements what we have learned in earlier courses.
+* things that didn't worked    
+the cooperation with the other team was bit difficult because we didn't have enough meeting between us and the other team    
+also, at first we worked on local computers but at some point we had to integrate our code with the other team's database,     
+which meant we had to upload our code to a sever which made the logical work a lot slower.    
+
+
+    
    
