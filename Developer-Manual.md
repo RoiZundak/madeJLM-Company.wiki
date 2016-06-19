@@ -68,6 +68,12 @@ input name = skill_[skillname] and input value = number of years of knowlage.exm
 
 note - any function which returns mulitpule students will return the ordered by Profile_strength field Desc exept for Admin functions.     
 
+###Includes: 
+these are the our externaly imported libraries:
+1. Bootstrap v 3.2.0/3.3.6
+2. Jquery v 1.12.2 
+3. [Sweetalert](http://t4t5.github.io/sweetalert/ "github link") custom alerts 
+
 
 ###Connect to DB
 If you want to know how we connect to our DB you need require (once) the file in php/db_connect.php.
