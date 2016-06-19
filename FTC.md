@@ -42,7 +42,7 @@ We tested our code using manual testing. Depending on these tests ,we changed an
 
 ###Project Summary:
 ####Main lessons we've learned:
-* The requirements stage - in this stage we had the most integration with our client, building and writing the specification documents.
+* The requirements stage - in this stage we had the most integration with our client, building and writing the specification documents.    
 We formulated the customer requirements and implemented his specification to the characterization documents.
 We had some technical exceptions like number of users for the system, developing environment, developing languages and database type, due to the dynamism of the project some of our expectations turned out to be false.
 
