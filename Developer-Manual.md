@@ -46,8 +46,8 @@ input name = skill_[skillname] and input value = number of years of knowlage.exm
   * function 20 = deactivated students, Admin function, shows the last 10 students who deactivated their accounts, shows their reason.
 
 
-note - any function which returns mulitpule students will return the ordered by Profile_strength field Desc exept for Admin functions. 
-***css Folder:**
+note - any function which returns mulitpule students will return the ordered by Profile_strength field Desc exept for Admin functions.     
+* **css Folder:**
 In this folder we have 1 CSS file,named "main.css" , all of our css code is in there.
 * **img Folder:**
 In this folder we have all the image files, our profile pictures,logo and more..
