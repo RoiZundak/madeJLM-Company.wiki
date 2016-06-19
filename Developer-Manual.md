@@ -25,11 +25,13 @@ Our one-time loaded page-> "index.html" in it you can see :
   * As this is the main page , you can see here that we block non-Chrome browsers.
 
 * **css Folder:**
-In this folder we have 2 CSS file,named "main.css" , all of our css code is in there And "sweetalert.css" for alerts(see includes list).
+In this folder we have 2 CSS files
+  * "main.css" , all of our css code is in there.    
+  * "sweetalert.css" for alerts(see includes list).    
 * **img Folder:**
 In this folder we have all the image files, our profile pictures,logo and more..
-* **js Folder:**
-  * In this folder we have 3 javascript file, named "main.js" in it there is all the angularjs code
+* **js Folder:**In this folder we have 3 javascript files,
+  * "main.js" in it there is all the angularjs code
     -mark that for each new page you create, you should add ".when" line in the $routeProvider.
   * "sweetalert.min.js" and "sweetalert-dev.js" for alerts(see includes list).
 * **partitials Folder:**    
