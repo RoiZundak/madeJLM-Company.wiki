@@ -62,6 +62,11 @@ the cooperation with the other team was bit difficult because we didn't have eno
 also, at first we worked on local computers but at some point we had to integrate our code with the other team's database,     
 which meant we had to upload our code to a sever which made the logical work a lot slower.    
 
+####Tools 
+* At first we started working with "WebStorm" as our main platform, but very fast we upgraded to "PhpStorm", a variant of the previous which was more compatible to our needs.
+* version control
+* languages
+* external 
 
     
    
