@@ -8,14 +8,29 @@ Once you are Registered, you will be provided with a link to our app.
 
 ###Libaries
 All the project sit's on:
-* **ActiveC** Folder --> **V0.1** Folder --> Finaly you can go to **index.html** File
-On this file you can see:
-* Our **Font** it's free font that we download from the internet -> **Quicksand-Regular**.
-* You can also change our favicon from there-> **favicon-96x96.png**.
+* **ActiveC** Folder --> **V0.1** Folder --> Finaly you can go to **index.html** file.
+
+* **V.01 Folder**    
+this is the main code folder, it contains all the below folders, and also these files:      
+Our **Font** it's free font that we download from the internet -> **Quicksand-Regular**.     
+Our favicon icon -> **favicon-96x96.png**.    
+Our Licence -> "LICENCE".    
+Our one-time loaded page-> "index.html" in it you can see :
 * All the includes for our website(see list below).
 * Angularjs ng-views for header, footer, and main partitial sections.
 * As this is the main page , you can see here that we block non-Chrome browsers.
 
+* **css Folder:**
+In this folder we have 1 CSS file,named "main.css" , all of our css code is in there.
+* **img Folder:**
+In this folder we have all the image files, our profile pictures,logo and more..
+* **js Folder:**
+In this folder we have 1 javascript file, named "main.js" in it there is all the angularjs code
+-mark that for each new page you create, you should add ".when" line in the $routeProvider.
+* **partitials Folder:**    
+In this folder we have all the pages that are visiable to companys. these include 404 pages, main page, login & logout, etc.
+* **templates Folder:**
+In this folder we have all the pages that are visiable to Admins. these include  login & logout, and the main admin page -"adminBasic". The folder also contains the header and footer for the entire website.
 
 ###comp_sql_querys.php
 * On this file you can see all our logic of the website,first we connect to our DB, after it you can see all the functions:
@@ -47,14 +62,6 @@ input name = skill_[skillname] and input value = number of years of knowlage.exm
 
 
 note - any function which returns mulitpule students will return the ordered by Profile_strength field Desc exept for Admin functions.     
-* **css Folder:**
-In this folder we have 1 CSS file,named "main.css" , all of our css code is in there.
-* **img Folder:**
-In this folder we have all the image files, our profile pictures,logo and more..
-* **js Folder:**
-In this foder we have 1 javascript file, named "main.js" in it there is all the angularjs code
--mark that for each new page you create, you should add ".when" line in the $routeProvider.
-
 
 
 ###Connect to DB
