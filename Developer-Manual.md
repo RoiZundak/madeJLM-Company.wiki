@@ -38,12 +38,10 @@ In this folder we have all the pages that are visiable to companys. these includ
 In this folder we have all the pages that are visiable to Admins. these include  login & logout, and the main admin page -"adminBasic". The folder also contains the header and footer for the entire website.
 
 ###comp_sql_querys.php
-* On this file you can see all our logic of the website,first we connect to our DB, after it you can see all the functions:
-there is some functions with SQL quires for example,simple query is to filter by who have linkedin:
-SELECT * FROM student WHERE linkedin<>'' ORDER BY profile_strength DESC.
-* You can see also the **profile_strength** the is the weight function for all student, each student have his own grade for it, in this PHP file we have 19 function, if u want you can see inside.
-Each function that involves cnnecting to the DB, should be writen here , if you must use Xmlhhtp object to call them.
-please do not change any function number-id as it may cause the function to fail.    
+* On this file you can see all our logic of the website,first we connect to our DB, after it you can see all the functions    
+* We have a total of 19 function,listed below.
+* Each function that involves cnnecting to the DB, should be writen here , if you must, use Xmlhhtp object to call them.    * Please do not change any function number-id as it may cause the function to fail.  
+* Function list: 
   * function 1 = show student id .receives the id of the student in the $_GET method, should be named 'q'.
   * function 3 = filter linkedin,return all the students that inserted a linkedin link, dosen't receive parameters.
   * function 4 = clear all filters , will return all students, dosen't receive parameters.
