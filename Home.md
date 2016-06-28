@@ -20,21 +20,21 @@ This project is developed as part of the requirements for a [software engineerin
 
 Please visit our wiki for furthur project info: 
 
-### [User Manual](../user-manual)
-### [Developer Manual] (../developer-manual)
+### [User Manual](https://github.com/RoiZundak/madeJLM-Company/wiki/user-manual)
+### [Developer Manual] (https://github.com/RoiZundak/madeJLM-Company/wiki/Developer-Manual)
 
-### [Team Page](../team)
+### [Team Page](https://github.com/RoiZundak/madeJLM-Company/wiki/team)
 
 ### Project Documents
 - [Project Idea](https://github.com/RoiZundak/madeJLM-Company/blob/master/SDF-Software%20Ducument%20Folder/First_presentation.pptx)
-- [Project Inception](../inception)
-- [Software Requirements Specification](../srs)
-- [Software Design Specification](../sds)
+- [Project Inception](https://github.com/RoiZundak/madeJLM-Company/wiki/inception)
+- [Software Requirements Specification](https://github.com/RoiZundak/madeJLM-Company/wiki/srs)
+- [Software Design Specification](https://github.com/RoiZundak/madeJLM-Company/wiki/sds)
 - [Organization Facebook page] (https://www.facebook.com/MadeinJLM/?fref=ts)
 
 ### Iteration Pages
-- [Iteration 0 - ZFR](../ZFR)
-- [Iteration 1 - MVP](../MVP)
-- [Iteration 2 - USM](../USM)
-- [Iteration 3 - SIS](../SIS)
-- [Iteration 4 - FTC](../FTC)
+- [Iteration 0 - ZFR](https://github.com/RoiZundak/madeJLM-Company/wiki/ZFR)
+- [Iteration 1 - MVP](https://github.com/RoiZundak/madeJLM-Company/wiki/MVP)
+- [Iteration 2 - USM](https://github.com/RoiZundak/madeJLM-Company/wiki/USM)
+- [Iteration 3 - SIS](https://github.com/RoiZundak/madeJLM-Company/wiki/SIS)
+- [Iteration 4 - FTC](https://github.com/RoiZundak/madeJLM-Company/wiki/FTC)
