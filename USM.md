@@ -44,4 +44,4 @@ We tested our code using manual testing. Depending on these tests ,we changed an
 * ״Login״ task was much more complicated than we expected.
 
 ###Next Iteration:
-[Iteration 3] (https://github.com/RoiZundak/madeJLM-Company/wiki/HLB&SUF)
+[Iteration 3] (https://github.com/RoiZundak/madeJLM-Company/wiki/SIS)
