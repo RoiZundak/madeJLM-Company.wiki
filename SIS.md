@@ -61,4 +61,4 @@ We tested our code using manual testing. Depending on these tests ,we changed an
 
 
 ###Next Iteration:
-[Iteration 4] (https://github.com/RoiZundak/madeJLM-Company/wiki/SNF)
+[Iteration 4] (https://github.com/RoiZundak/madeJLM-Company/wiki/FTC)
