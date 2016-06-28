@@ -43,4 +43,4 @@ We tested our code using manual testing. Depending on these tests ,we changed an
 * Although it's not performed on this iteration , we add a feature of sending us mail.
 
 ###Next Iteration:
-[Iteration 2](https://github.com/RoiZundak/madeJLM-Company/wiki/ASM)
+[Iteration 2](https://github.com/RoiZundak/madeJLM-Company/wiki/USM)
