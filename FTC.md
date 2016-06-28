@@ -62,6 +62,11 @@ the cooperation with the other team was bit difficult because we didn't have eno
 also, at first we worked on local computers but at some point we had to integrate our code with the other team's database,     
 which meant we had to upload our code to a sever which made the logical work a lot slower.    
 
+####Server side
+As We mentioned before, We worked in collaboration with the other team - "madeinJLM-students". According to their constraints, we use mySql database.
+In this project we used an existing private server running Cpanel of the second group so we didn't have to build a new one.
+During the customer installation we will create a new database.
+
 ####Tools 
 * At first we started working with "WebStorm" as our main platform, but very fast we upgraded to "PhpStorm", a variant of the previous which was more compatible to our needs.
 * As a version control system, we used "Github" implemented by PhpStorm's vcs.
